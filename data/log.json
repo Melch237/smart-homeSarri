@@ -1,0 +1,74 @@
+[
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "backup",
+    "messaggio": "Backup registrato: /home/fatnigga/Musica/smart-home oop con test/data/backups/backup_20260523_112851.json"
+  },
+  {
+    "categoria": "backup",
+    "messaggio": "Backup registrato: /home/fatnigga/Musica/smart-home oop con test/data/backups/backup_20260523_112853.json"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Tema applicato: Scuro"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Tema applicato: Chiaro"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Tema applicato: Scuro"
+  },
+  {
+    "categoria": "allarmi",
+    "messaggio": "Allarme da Sirena Smart Home: lu gattu puzzu"
+  },
+  {
+    "categoria": "allarmi",
+    "messaggio": "Supporto contattato"
+  },
+  {
+    "categoria": "automazione",
+    "messaggio": "FinestraCucina: disattivato (notte (buio))"
+  },
+  {
+    "categoria": "automazione",
+    "messaggio": "Climatizzatore: attivato (temperatura 23.2\u00b0C compresa nelle soglie impostate)"
+  },
+  {
+    "categoria": "automazione",
+    "messaggio": "RobotPulizia: disattivato (orario reale 11:00 fuori dal periodo 21:00-22:00)"
+  },
+  {
+    "categoria": "automazione",
+    "messaggio": "Profumatore: disattivato (orario reale 11:00 fuori dal periodo 16:00-17:00)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: Ali (P)"
+  },
+  {
+    "categoria": "accessi",
+    "messaggio": "Login: RiccardoSquadroni (P)"
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "utenti": [
+    {
+      "id": "U01",
+      "nome": "Ali",
+      "pin": 11111,
+      "tipo": "P",
+      "data_creazione": "2025-01-10",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "A01",
+      "nome": "Admin",
+      "pin": 99999,
+      "azienda": "SmartHome Srl",
+      "tipo": "A",
+      "data_creazione": "2025-01-01",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U02",
+      "nome": "Samuel",
+      "pin": 11111,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U03",
+      "nome": "RiccardoFormentini",
+      "pin": 33333,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U04",
+      "nome": "RiccardoSquadroni",
+      "pin": 44444,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    }
+  ],
+  "dispositivi": [
+    {
+      "id": "A01",
+      "nome": "LuceSala",
+      "stato": false,
+      "stanza": "Sala",
+      "tipo": "attuatore",
+      "tipo_attuatore": "luci",
+      "valore_impostato": null
+    },
+    {
+      "id": "A02",
+      "nome": "AllarmeGas",
+      "stato": false,
+      "stanza": "Cucina",
+      "tipo": "attuatore",
+      "tipo_attuatore": "finestre",
+      "valore_impostato": null
+    },
+    {
+      "id": "S01",
+      "nome": "SensoreGas",
+      "stato": true,
+      "stanza": "Cucina",
+      "tipo": "sensore",
+      "tipo_sensore": "gas"
+    },
+    {
+      "id": "S02",
+      "nome": "SensoreTemp",
+      "stato": true,
+      "stanza": "Soggiorno",
+      "tipo": "sensore",
+      "tipo_sensore": "temperatura"
+    },
+    {
+      "id": "S03",
+      "nome": "SensoreLuce",
+      "stato": true,
+      "stanza": "Sala",
+      "tipo": "sensore",
+      "tipo_sensore": "luminosita"
+    }
+  ],
+  "log": [
+    {
+      "categoria": "accessi",
+      "messaggio": "Sistema avviato"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Abdelali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Abdelali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Marco"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Modificato account: Marcoletto"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Samuel"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Marcoletto"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Matteo"
+    },
+    {
+      "categoria": "backup",
+      "messaggio": "Backup registrato: C:\\Users\\chara\\Desktop\\UNIVPM\\2.ING SOFTWARE E PROGRAMMAZIONE\\SMART HOME\\smart-home oop con test\\smart-home oop con test\\data\\backups\\backup_20260515_171112.json"
+    },
+    {
+      "categoria": "backup",
+      "messaggio": "Backup registrato: C:\\Users\\chara\\Desktop\\UNIVPM\\2.ING SOFTWARE E PROGRAMMAZIONE\\SMART HOME\\smart-home oop con test\\smart-home oop con test\\data\\backups\\backup_20260515_173044.json"
+    },
+    {
+      "categoria": "backup",
+      "messaggio": "Backup registrato: C:\\Users\\chara\\Desktop\\UNIVPM\\2.ING SOFTWARE E PROGRAMMAZIONE\\SMART HOME\\smart-home oop con test\\smart-home oop con test\\data\\backups\\backup_20260515_173107.json"
+    },
+    {
+      "categoria": "dispositivi",
+      "messaggio": "Regola modificata su TermoCucina: 0"
+    },
+    {
+      "categoria": "allarmi",
+      "messaggio": "Allarme da TermoCucina: Non funziona"
+    },
+    {
+      "categoria": "allarmi",
+      "messaggio": "Allarme da TermoCucina: Nero in casa"
+    },
+    {
+      "categoria": "allarmi",
+      "messaggio": "Supporto contattato"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Paolo Brosio"
+    },
+    {
+      "categoria": "dispositivi",
+      "messaggio": "Aggiunto dispositivo: DildoElettrico"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Admin (A)"
+    },
+    {
+      "categoria": "automazione",
+      "messaggio": "Regola: SensoreGas \u2192 AllarmeGas (min=False, max=None)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Luca (O)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Mario (P)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Mario (P)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Ali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Admin (A)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Modificato account: Ali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Modificato account: Samuel"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Ali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Samuel"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Samuel"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: RiccardoFormentini"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: RiccardoSquadroni"
+    }
+  ]
+}

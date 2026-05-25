@@ -1,0 +1,151 @@
+{
+  "utenti": [
+    {
+      "id": "U01",
+      "nome": "Ali",
+      "pin": 11111,
+      "tipo": "P",
+      "data_creazione": "2025-01-10",
+      "ultimo_accesso": "2026-05-23"
+    },
+    {
+      "id": "A01",
+      "nome": "Admin",
+      "pin": 99999,
+      "azienda": "SmartHome Srl",
+      "tipo": "A",
+      "data_creazione": "2025-01-01",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U02",
+      "nome": "Samuel",
+      "pin": 11111,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U03",
+      "nome": "RiccardoFormentini",
+      "pin": 33333,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U04",
+      "nome": "RiccardoSquadroni",
+      "pin": 44444,
+      "tipo": "P",
+      "data_creazione": "2026-05-21",
+      "ultimo_accesso": "2026-05-21"
+    },
+    {
+      "id": "U100",
+      "nome": "Samuelito",
+      "pin": 99999,
+      "tipo": "O",
+      "data_creazione": "2026-05-22",
+      "ultimo_accesso": "2026-05-22"
+    }
+  ],
+  "dispositivi": [
+    {
+      "id": "A01",
+      "nome": "FinestraSalotto",
+      "stato": true,
+      "stanza": "Sala",
+      "tipo": "attuatore",
+      "tipo_attuatore": "automazione",
+      "valore_impostato": null
+    },
+    {
+      "id": "A02",
+      "nome": "FinestraCucina",
+      "stato": true,
+      "stanza": "Cucina",
+      "tipo": "attuatore",
+      "tipo_attuatore": "automazione",
+      "valore_impostato": null
+    },
+    {
+      "id": "A03",
+      "nome": "Climatizzatore",
+      "stato": true,
+      "stanza": "Cucina",
+      "tipo": "attuatore",
+      "tipo_attuatore": "clima",
+      "valore_impostato": null
+    },
+    {
+      "id": "A04",
+      "nome": "RobotPulizia",
+      "stato": false,
+      "stanza": "Soggiorno",
+      "tipo": "attuatore",
+      "tipo_attuatore": "comfort",
+      "valore_impostato": null
+    },
+    {
+      "id": "ALLARME_SYS",
+      "nome": "Sirena Smart Home",
+      "stato": true,
+      "stanza": "Corridoio",
+      "tipo": "attuatore",
+      "tipo_attuatore": "sicurezza",
+      "valore_impostato": null
+    },
+    {
+      "id": "A05",
+      "nome": "Profumatore",
+      "stato": false,
+      "stanza": "Corridoio",
+      "tipo": "attuatore",
+      "tipo_attuatore": "comfort",
+      "valore_impostato": null
+    },
+    {
+      "id": "S01",
+      "nome": "SensoreGas",
+      "stato": true,
+      "stanza": "Cucina",
+      "tipo": "sensore",
+      "tipo_sensore": "gas"
+    },
+    {
+      "id": "S02",
+      "nome": "SensoreTemp",
+      "stato": true,
+      "stanza": "Soggiorno",
+      "tipo": "sensore",
+      "tipo_sensore": "temperatura"
+    },
+    {
+      "id": "S03",
+      "nome": "SensoreLuce",
+      "stato": true,
+      "stanza": "Terrazza",
+      "tipo": "sensore",
+      "tipo_sensore": "luminosita"
+    }
+  ],
+  "log": [
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Ali (P)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Ali (P)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Ali (P)"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Login: Ali (P)"
+    }
+  ]
+}

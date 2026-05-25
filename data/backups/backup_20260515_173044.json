@@ -1,0 +1,102 @@
+{
+  "utenti": [
+    {
+      "id": "U01",
+      "nome": "Mario",
+      "pin": 12345,
+      "tipo": "P",
+      "data_creazione": "2025-01-10",
+      "ultimo_accesso": "2025-01-10"
+    },
+    {
+      "id": "U02",
+      "nome": "Luca",
+      "pin": 54321,
+      "tipo": "O",
+      "data_creazione": "2025-02-01",
+      "ultimo_accesso": "2025-02-01"
+    },
+    {
+      "id": "A01",
+      "nome": "Admin",
+      "pin": 99999,
+      "azienda": "SmartHome Srl",
+      "tipo": "A",
+      "data_creazione": "2025-01-01",
+      "ultimo_accesso": "2025-05-01"
+    },
+    {
+      "id": "23",
+      "nome": "Samuel",
+      "pin": 12394,
+      "tipo": "O",
+      "data_creazione": "2026-05-15",
+      "ultimo_accesso": "2026-05-15"
+    },
+    {
+      "id": "105",
+      "nome": "Matteo",
+      "pin": 12345,
+      "tipo": "O",
+      "data_creazione": "2026-05-15",
+      "ultimo_accesso": "2026-05-15"
+    }
+  ],
+  "dispositivi": [
+    {
+      "id": "D01",
+      "nome": "LuceSala",
+      "stato": false,
+      "caratteristiche": "dimmer 80%",
+      "categoria": "illuminazione",
+      "condizione_automazione": ""
+    },
+    {
+      "id": "D02",
+      "nome": "TermoCucina",
+      "stato": true,
+      "caratteristiche": "soglia 22C",
+      "categoria": "temperatura",
+      "condizione_automazione": "",
+      "valore": 21.5
+    }
+  ],
+  "log": [
+    {
+      "categoria": "accessi",
+      "messaggio": "Sistema avviato"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Abdelali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Abdelali"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Marco"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Modificato account: Marcoletto"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Samuel"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Eliminato account: Marcoletto"
+    },
+    {
+      "categoria": "accessi",
+      "messaggio": "Creato account: Matteo"
+    },
+    {
+      "categoria": "backup",
+      "messaggio": "Backup registrato: C:\\Users\\chara\\Desktop\\UNIVPM\\2.ING SOFTWARE E PROGRAMMAZIONE\\SMART HOME\\smart-home oop con test\\smart-home oop con test\\data\\backups\\backup_20260515_171112.json"
+    }
+  ]
+}

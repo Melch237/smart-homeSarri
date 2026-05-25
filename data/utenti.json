@@ -1,0 +1,51 @@
+[
+  {
+    "id": "U01",
+    "nome": "Ali",
+    "pin": 11111,
+    "tipo": "P",
+    "data_creazione": "2025-01-10",
+    "ultimo_accesso": "2026-05-25"
+  },
+  {
+    "id": "A01",
+    "nome": "Admin",
+    "pin": 99999,
+    "azienda": "SmartHome Srl",
+    "tipo": "A",
+    "data_creazione": "2025-01-01",
+    "ultimo_accesso": "2026-05-21"
+  },
+  {
+    "id": "U02",
+    "nome": "Samuel",
+    "pin": 11111,
+    "tipo": "P",
+    "data_creazione": "2026-05-21",
+    "ultimo_accesso": "2026-05-21"
+  },
+  {
+    "id": "U03",
+    "nome": "RiccardoFormentini",
+    "pin": 33333,
+    "tipo": "P",
+    "data_creazione": "2026-05-21",
+    "ultimo_accesso": "2026-05-21"
+  },
+  {
+    "id": "U04",
+    "nome": "RiccardoSquadroni",
+    "pin": 44444,
+    "tipo": "P",
+    "data_creazione": "2026-05-21",
+    "ultimo_accesso": "2026-05-25"
+  },
+  {
+    "id": "U100",
+    "nome": "Samuelito",
+    "pin": 99999,
+    "tipo": "O",
+    "data_creazione": "2026-05-22",
+    "ultimo_accesso": "2026-05-22"
+  }
+]

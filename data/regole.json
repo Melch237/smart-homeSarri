@@ -1,0 +1,26 @@
+[
+  {
+    "sensore_id": "S03",
+    "attuatore_id": "A02",
+    "condizione_min": true,
+    "condizione_max": null
+  },
+  {
+    "sensore_id": "S02",
+    "attuatore_id": "A03",
+    "condizione_min": 0.0,
+    "condizione_max": 30.0
+  },
+  {
+    "sensore_id": "TEMPO",
+    "attuatore_id": "A04",
+    "condizione_min": 21,
+    "condizione_max": 22
+  },
+  {
+    "sensore_id": "TEMPO",
+    "attuatore_id": "A05",
+    "condizione_min": 16,
+    "condizione_max": 17
+  }
+]

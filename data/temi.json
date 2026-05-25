@@ -1,0 +1,17 @@
+{
+  "tema_attivo": "T02",
+  "temi": [
+    {
+      "id": "T01",
+      "nome": "Chiaro",
+      "colore_caratteri": "#000000",
+      "colore_sfondo": "#FFFFFF"
+    },
+    {
+      "id": "T02",
+      "nome": "Scuro",
+      "colore_caratteri": "#FFFFFF",
+      "colore_sfondo": "#1a1a2e"
+    }
+  ]
+}
